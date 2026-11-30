@@ -5,10 +5,13 @@
 # Builds the App Store tarball from the committed state and signs it.
 #
 #   tools/release.sh            build/clientside_video_thumbnails-<version>.tar.gz and its signature
-#   tools/release.sh --publish  also tag v<version>, push the tag and create the GitHub release
+#   tools/release.sh --publish  also tag v<version>, push the tag, create the GitHub release
+#                               and register it in the App Store
 #
 # Signing key: ~/.nextcloud/certificates/clientside_video_thumbnails.key, or KEY=<path>.
-# It never goes into the repository.
+# App Store API token (apps.nextcloud.com → Account → API token): ~/.nextcloud/appstore-token,
+# or TOKEN_FILE=<path>. Without it, --publish prints what to paste into "Upload app release".
+# Neither ever goes into the repository.
 # Left out of the tarball: see .gitattributes (export-ignore).
 
 set -euo pipefail
@@ -16,6 +19,7 @@ set -euo pipefail
 APP=clientside_video_thumbnails
 REPO=Unispezi/nextcloud-clientside-video-thumbnails
 KEY="${KEY:-$HOME/.nextcloud/certificates/$APP.key}"
+TOKEN_FILE="${TOKEN_FILE:-$HOME/.nextcloud/appstore-token}"
 cd "$(dirname "$0")/.."
 
 version="$(sed -n 's#.*<version>\(.*\)</version>.*#\1#p' appinfo/info.xml)"
@@ -44,8 +48,22 @@ if [[ "${1:-}" == --publish ]]; then
 	git tag -a "v$version" -m "Release $version"
 	git push origin "v$version"
 	gh release create "v$version" "$tarball" -R "$REPO" --title "$version" --notes "$notes"
+	download="https://github.com/$REPO/releases/download/v$version/$APP-$version.tar.gz"
 	echo
+	if [[ -f "$TOKEN_FILE" ]]; then
+		body="$(printf '{"download":"%s","signature":"%s","nightly":false}' "$download" "$signature")"
+		# The token goes in via a header file so it doesn't show up in the process list.
+		status="$(curl -sS -o build/appstore-response.txt -w '%{http_code}' -X POST https://apps.nextcloud.com/api/v1/apps/releases \
+			-H @<(printf 'Authorization: Token %s\n' "$(tr -d '[:space:]' < "$TOKEN_FILE")") \
+			-H 'Content-Type: application/json' -d "$body")" || status=000
+		case "$status" in
+			200|201) echo "App Store: release $version registered (HTTP $status)"; exit 0 ;;
+			*) echo "App Store: HTTP $status: $(cat build/appstore-response.txt 2>/dev/null)"; echo "Paste it by hand instead:" ;;
+		esac
+	else
+		echo "No App Store token at $TOKEN_FILE."
+	fi
 	echo "App Store → Upload app release:"
-	echo "  Download: https://github.com/$REPO/releases/download/v$version/$APP-$version.tar.gz"
+	echo "  Download: $download"
 	echo "  Signature: $signature"
 fi

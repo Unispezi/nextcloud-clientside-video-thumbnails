@@ -61,7 +61,7 @@ CI runs the same checks on every push and pull request: REUSE licence check, inf
 
 1. In `CHANGELOG.md`, date the entry: `## 1.1.0 - YYYY-MM-DD`. Commit.
 2. `tools/release.sh` builds `build/clientside_video_thumbnails-<version>.tar.gz` from HEAD and signs it with `~/.nextcloud/certificates/clientside_video_thumbnails.key`. What stays out of the tarball is listed in `.gitattributes`.
-3. `tools/release.sh --publish` also tags the version, creates the GitHub release and prints the download URL and signature for the App Store's "Upload app release" form.
+3. `tools/release.sh --publish` also tags the version, creates the GitHub release and registers it in the App Store with the API token in `~/.nextcloud/appstore-token`. Without the token it prints the download URL and signature for the "Upload app release" form.
 
 ## Credits
 
