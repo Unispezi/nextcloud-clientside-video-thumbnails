@@ -12,7 +12,7 @@
 	if (!core) {
 		return
 	}
-	const { APP_ID, isFailed, markFailed, clearFailed, currentUser, requestToken, webroot, saveData, getPreferences, setPreference, onWifi, isCharging, onConditionsChange, davUrl, renderFrame, upload } = core
+	const { APP_ID, isFailed, markFailed, clearFailed, currentUser, requestToken, webroot, saveData, getPreferences, setPreference, onWifi, isCharging, onConditionsChange, davUrl, renderFrameWhenVisible, upload } = core
 
 	const translate = (text, vars) => (typeof window.t === 'function' ? window.t(APP_ID, text, vars, undefined, { escape: false }) : text.replace(/{(\w+)}/g, (m, k) => (vars && k in vars ? vars[k] : m)))
 	const translatePlural = (singular, plural, count, vars) => (typeof window.n === 'function'
@@ -228,7 +228,13 @@
 					current.textContent = video.path
 					let blob
 					try {
-						blob = await renderFrame(davUrl(uid, video.path))
+						blob = await renderFrameWhenVisible(davUrl(uid, video.path), (paused) => {
+							if (paused) {
+								status.textContent = translate('Paused while this page is in the background.')
+							} else {
+								report()
+							}
+						})
 					} catch (e) {
 						markFailed(video.fileid)
 						failed++

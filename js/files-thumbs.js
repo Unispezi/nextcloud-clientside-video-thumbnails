@@ -21,7 +21,7 @@
 	if (!core) {
 		return
 	}
-	const { APP_ID, PREFIX, isFailed, markFailed, currentUser, requestToken, saveData, onConditionsChange, conditionsAllow, davUrl, renderFrame, upload } = core
+	const { APP_ID, PREFIX, isFailed, markFailed, currentUser, requestToken, saveData, onConditionsChange, conditionsAllow, davUrl, renderFrameWhenVisible, upload } = core
 
 	if (localStorage.getItem(PREFIX + 'disabled') === '1') {
 		return
@@ -197,7 +197,7 @@
 
 		let blob
 		try {
-			blob = await renderFrame(item.davUrl)
+			blob = await renderFrameWhenVisible(item.davUrl)
 		} catch (e) {
 			console.info('[' + APP_ID + '] no frame for ' + item.path + ': ' + e.message)
 			markFailed(item.fileid)

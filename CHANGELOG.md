@@ -8,6 +8,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ### Changed
 - App Store listing: a logo and two screenshots (without/with the app, find-and-fix); the upload limits are no longer listed as a feature.
 
+### Fixed
+- A video that was being rendered while the page went to the background (tab switch, screen off) no longer ends up on the list of videos this browser cannot render. Rendering now pauses while the page is hidden and tries that video again when the page is back; find-and-fix says so in its status line.
+
 ## 1.1.0 - 2026-11-30
 
 Forked from [Video Thumbnail Relay](https://github.com/silversong88/video_thumbs_relay) 1.0.0 as Clientside Video Thumbnails.

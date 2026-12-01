@@ -32,6 +32,7 @@ OC.L10N.register(
         "Searching for videos…": "Suche Videos …",
         "Stop": "Stopp",
         "Stopped.": "Gestoppt.",
+        "Paused while this page is in the background.": "Pausiert, solange diese Seite im Hintergrund ist.",
         "This device: {network}, {battery}.": "Dieses Gerät: {network}, {battery}.",
         "Video previews are rendered in the browser of whoever opens a folder in Files, and uploaded to this server. Videos the browser can't play stay without a preview.": "Video-Vorschaubilder erzeugt der Browser, in dem jemand einen Ordner in Dateien öffnet, und lädt sie auf diesen Server. Videos, die der Browser nicht abspielen kann, bleiben ohne Vorschaubild.",
         "You are on mobile data. Each video costs a few MB.": "Du bist im Mobilfunknetz. Jedes Video kostet ein paar MB.",

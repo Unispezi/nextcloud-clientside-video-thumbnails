@@ -231,6 +231,50 @@
 		})
 	}
 
+	// Browsers hold back video decoding in hidden pages, so a frame grab there runs into the timeout
+	// although the video is fine. Only start while the page is visible, and if the page was hidden
+	// while it ran, try again once it is back instead of failing. onPause(true/false) reports waiting.
+	function whenVisible() {
+		if (document.visibilityState === 'visible') {
+			return Promise.resolve()
+		}
+		return new Promise((resolve) => {
+			const check = () => {
+				if (document.visibilityState === 'visible') {
+					document.removeEventListener('visibilitychange', check)
+					resolve()
+				}
+			}
+			document.addEventListener('visibilitychange', check)
+		})
+	}
+
+	async function renderFrameWhenVisible(src, onPause = () => {}) {
+		for (;;) {
+			if (document.visibilityState !== 'visible') {
+				onPause(true)
+				await whenVisible()
+				onPause(false)
+			}
+			let hidden = false
+			const note = () => {
+				if (document.visibilityState !== 'visible') {
+					hidden = true
+				}
+			}
+			document.addEventListener('visibilitychange', note)
+			try {
+				return await renderFrame(src)
+			} catch (e) {
+				if (!hidden) {
+					throw e
+				}
+			} finally {
+				document.removeEventListener('visibilitychange', note)
+			}
+		}
+	}
+
 	async function upload(path, blob) {
 		const body = new FormData()
 		body.append('path', path)
@@ -267,7 +311,7 @@
 		onConditionsChange,
 		conditionsAllow,
 		davUrl,
-		renderFrame,
+		renderFrameWhenVisible,
 		upload,
 	}
 })()
