@@ -6,7 +6,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ## 1.1.1 - 2026-12-01
 
 ### Changed
-- App Store listing: screenshot added; the upload limits are no longer listed as a feature.
+- App Store listing: a logo and two screenshots (without/with the app, find-and-fix); the upload limits are no longer listed as a feature.
 
 ## 1.1.0 - 2026-11-30
 

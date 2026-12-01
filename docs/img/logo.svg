@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b1055"/>
+      <stop offset="0.55" stop-color="#7a1f6b"/>
+      <stop offset="1" stop-color="#ff6a3d"/>
+    </linearGradient>
+    <linearGradient id="pic" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd166"/>
+      <stop offset="1" stop-color="#ff6a3d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <!-- film frame -->
+  <g transform="translate(400 130)">
+    <rect x="0" y="0" width="480" height="380" rx="44" fill="#fff"/>
+    <!-- perforations -->
+    <g fill="#2b1055">
+      <rect x="40"  y="22" width="36" height="26" rx="7"/><rect x="112" y="22" width="36" height="26" rx="7"/>
+      <rect x="184" y="22" width="36" height="26" rx="7"/><rect x="256" y="22" width="36" height="26" rx="7"/>
+      <rect x="328" y="22" width="36" height="26" rx="7"/><rect x="400" y="22" width="36" height="26" rx="7"/>
+      <rect x="40"  y="332" width="36" height="26" rx="7"/><rect x="112" y="332" width="36" height="26" rx="7"/>
+      <rect x="184" y="332" width="36" height="26" rx="7"/><rect x="256" y="332" width="36" height="26" rx="7"/>
+      <rect x="328" y="332" width="36" height="26" rx="7"/><rect x="400" y="332" width="36" height="26" rx="7"/>
+    </g>
+    <!-- picture: the grabbed frame -->
+    <clipPath id="c"><rect x="36" y="70" width="408" height="240" rx="18"/></clipPath>
+    <g clip-path="url(#c)">
+      <rect x="36" y="70" width="408" height="240" fill="#2b1055"/>
+      <circle cx="350" cy="140" r="38" fill="url(#pic)"/>
+      <path d="M36 310 L170 170 L250 250 L310 195 L444 310 Z" fill="#7a1f6b"/>
+      <path d="M36 310 L130 235 L210 310 Z" fill="#ff6a3d"/>
+    </g>
+  </g>
+  <!-- sparkle: made right here, in the browser -->
+  <g transform="translate(870 480)" fill="#ffd166">
+    <path d="M0 -70 C10 -18 18 -10 70 0 C18 10 10 18 0 70 C-10 18 -18 10 -70 0 C-18 -10 -10 -18 0 -70 Z"/>
+  </g>
+  <text x="640" y="625" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="54" font-weight="bold" fill="#fff">Clientside Video Thumbnails</text>
+</svg>

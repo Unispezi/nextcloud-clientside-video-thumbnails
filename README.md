@@ -3,7 +3,7 @@
 **Help for users and admins: https://unispezi.github.io/nextcloud-clientside-video-thumbnails/** (from `docs/`)
 
 
-![Files in grid view: video previews rendered by the browser](docs/img/screenshot.png)
+![Files without and with Clientside Video Thumbnails](docs/img/before-after.png)
 Video previews for Nextcloud instances that can't run FFmpeg themselves, such as managed and shared hosting like Hetzner Storage Share.
 
 There are two parts:

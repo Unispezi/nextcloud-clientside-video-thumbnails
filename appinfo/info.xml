@@ -44,7 +44,9 @@ This app is a fork of [Video Thumbnail Relay](https://github.com/silversong88/vi
     <website>https://unispezi.github.io/nextcloud-clientside-video-thumbnails/</website>
     <bugs>https://github.com/Unispezi/nextcloud-clientside-video-thumbnails/issues</bugs>
     <repository type="git">https://github.com/Unispezi/nextcloud-clientside-video-thumbnails.git</repository>
-    <screenshot>https://unispezi.github.io/nextcloud-clientside-video-thumbnails/img/screenshot.png</screenshot>
+    <screenshot>https://unispezi.github.io/nextcloud-clientside-video-thumbnails/img/logo.png</screenshot>
+    <screenshot>https://unispezi.github.io/nextcloud-clientside-video-thumbnails/img/before-after.png</screenshot>
+    <screenshot>https://unispezi.github.io/nextcloud-clientside-video-thumbnails/img/find-and-fix.png</screenshot>
     <dependencies>
         <php min-version="8.2" max-version="8.5"/>
         <nextcloud min-version="31" max-version="34"/>

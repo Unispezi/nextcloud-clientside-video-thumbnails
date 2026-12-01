@@ -4,7 +4,7 @@
 
 Video previews for Nextcloud instances that can't run FFmpeg, such as managed hosting like Hetzner Storage Share. Your browser renders them.
 
-![Files in grid view: video previews rendered by the browser](img/screenshot.png)
+![Files without and with Clientside Video Thumbnails](img/before-after.png)
 
 ## How it works
 
