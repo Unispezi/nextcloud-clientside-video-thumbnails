@@ -29,7 +29,7 @@
 The app sends no data to third parties. Videos are read and thumbnails uploaded by your own browser, with your own Nextcloud login.
 
 This app is a fork of [Video Thumbnail Relay](https://github.com/silversong88/video_thumbs_relay) by silversong88, which in turn is a fork of [localthumbs](https://github.com/hersche/nc-local-thumbnailer) by Vinzenz Hersche.]]></description>
-    <version>1.1.0</version>
+    <version>1.1.1</version>
     <licence>AGPL-3.0-or-later</licence>
     <author homepage="https://github.com/Unispezi">Unispezi</author>
     <author mail="silversong.88@gmail.com" homepage="https://github.com/silversong88">silversong88</author>
@@ -44,6 +44,7 @@ This app is a fork of [Video Thumbnail Relay](https://github.com/silversong88/vi
     <website>https://unispezi.github.io/nextcloud-clientside-video-thumbnails/</website>
     <bugs>https://github.com/Unispezi/nextcloud-clientside-video-thumbnails/issues</bugs>
     <repository type="git">https://github.com/Unispezi/nextcloud-clientside-video-thumbnails.git</repository>
+    <screenshot>https://unispezi.github.io/nextcloud-clientside-video-thumbnails/img/screenshot.png</screenshot>
     <dependencies>
         <php min-version="8.2" max-version="8.5"/>
         <nextcloud min-version="31" max-version="34"/>

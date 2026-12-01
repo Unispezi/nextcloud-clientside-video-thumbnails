@@ -5,6 +5,8 @@ description: Video-Vorschaubilder für Nextcloud ohne FFmpeg, erzeugt in deinem 
 
 [English](../index.md)
 
+![Dateien in der Kachelansicht: Video-Vorschauen, vom Browser erzeugt](../img/screenshot.png)
+
 Video-Vorschaubilder für Nextcloud-Instanzen ohne FFmpeg, etwa bei Managed Hosting wie Hetzner Storage Share. Dein Browser erzeugt sie.
 
 ## So funktioniert es
