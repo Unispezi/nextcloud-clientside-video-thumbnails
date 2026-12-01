@@ -22,7 +22,6 @@
 **Features**
 
 - No FFmpeg is needed on the server, and no extra machine.
-- Accepts only JPEG images up to 16 MB, and only for video files the uploading user can access.
 - Deletes thumbnails automatically when their video is permanently deleted, and deletes all stored data when the app is uninstalled.
 
 **Privacy**
