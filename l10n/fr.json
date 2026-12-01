@@ -1,0 +1,65 @@
+{
+    "translations": {
+        "Automatically generate video thumbnails": "Générer automatiquement les vignettes de vidéos",
+        "Clientside Video Thumbnails": "Clientside Video Thumbnails",
+        "Could not save: {reason}": "Enregistrement impossible : {reason}",
+        "Create missing thumbnails": "Créer les vignettes manquantes",
+        "Data saver is on.": "L’économiseur de données est activé.",
+        "Delete ALL my thumbnails": "Supprimer TOUTES mes vignettes",
+        "Delete ALL thumbnails of all users": "Supprimer TOUTES les vignettes de tous les utilisateurs",
+        "Delete all my thumbnails": "Supprimer toutes mes vignettes",
+        "Delete all thumbnails of all users": "Supprimer toutes les vignettes de tous les utilisateurs",
+        "Delete all video thumbnails of all users?": "Supprimer toutes les vignettes de vidéos de tous les utilisateurs ?",
+        "Delete the thumbnails of all your videos?": "Supprimer les vignettes de toutes vos vidéos ?",
+        "Deleted.": "Supprimé.",
+        "Deletes ALL thumbnails of your videos. They will be regenerated the next time a video is listed.": "Supprime TOUTES les vignettes de vos vidéos. Elles seront régénérées la prochaine fois qu’une vidéo sera affichée dans une liste.",
+        "Deletes ALL video thumbnails of all users. They will be regenerated the next time a video is listed.": "Supprime TOUTES les vignettes de vidéos de tous les utilisateurs. Elles seront régénérées la prochaine fois qu’une vidéo sera affichée dans une liste.",
+        "Find and fix videos without thumbnail": "Trouver et corriger les vidéos sans vignette",
+        "Finished.": "Terminé.",
+        "Generate video thumbnails when videos are listed. This will download a part of the video and upload the thumbnail, so it uses some battery and network traffic.": "Génère les vignettes de vidéos lorsque les vidéos sont affichées dans une liste. Une partie de la vidéo est téléchargée et la vignette est envoyée, ce qui consomme un peu de batterie et de trafic réseau.",
+        "Mobile device: only on Wi-Fi": "Appareil mobile : uniquement en Wi-Fi",
+        "Mobile device: only while charging": "Appareil mobile : uniquement pendant la charge",
+        "No videos found.": "Aucune vidéo trouvée.",
+        "Not charging. Rendering many videos drains the battery.": "Pas en charge. Le rendu de nombreuses vidéos décharge la batterie.",
+        "Not signed in.": "Non connecté.",
+        "Only the first {count} videos were searched.": "Seules les {count} premières vidéos ont été recherchées.",
+        "Open documentation": "Ouvrir la documentation",
+        "Request failed ({status})": "Échec de la requête ({status})",
+        "Retry videos with errors": "Réessayer les vidéos en erreur",
+        "Search failed ({status})": "Échec de la recherche ({status})",
+        "Searches all your files for videos without a preview and renders one in this browser. Keep this page open until it is done. Each video costs a few MB of data.": "Recherche dans tous vos fichiers les vidéos sans aperçu et en génère un dans ce navigateur. Gardez cette page ouverte jusqu’à la fin. Chaque vidéo consomme quelques Mo de données.",
+        "Searching for videos…": "Recherche de vidéos…",
+        "Stop": "Arrêter",
+        "Stopped.": "Arrêté.",
+        "Paused while this page is in the background.": "En pause tant que cette page est en arrière-plan.",
+        "This device: {network}, {battery}.": "Cet appareil : {network}, {battery}.",
+        "Video previews are rendered in the browser of whoever opens a folder in Files, and uploaded to this server. Videos the browser can't play stay without a preview.": "Les aperçus vidéo sont générés dans le navigateur de la personne qui ouvre un dossier dans Fichiers, puis envoyés à ce serveur. Les vidéos que le navigateur ne peut pas lire restent sans aperçu.",
+        "You are on mobile data. Each video costs a few MB.": "Vous utilisez les données mobiles. Chaque vidéo consomme quelques Mo.",
+        "_{count} skipped because this browser could not render it before._::_{count} skipped because this browser could not render them before._": [
+            "{count} ignorée, car ce navigateur n’a pas pu en effectuer le rendu auparavant.",
+            "{count} ignorées, car ce navigateur n’a pas pu en effectuer le rendu auparavant."
+        ],
+        "_{count} thumbnail deleted._::_{count} thumbnails deleted._": [
+            "{count} vignette supprimée.",
+            "{count} vignettes supprimées."
+        ],
+        "_{count} video without thumbnail_::_{count} videos without thumbnail_": [
+            "{count} vidéo sans vignette",
+            "{count} vidéos sans vignette"
+        ],
+        "_{count} video, it has a thumbnail._::_{count} videos, all have a thumbnail._": [
+            "{count} vidéo, elle a une vignette.",
+            "{count} vidéos, toutes ont une vignette."
+        ],
+        "cannot render: {reason}": "rendu impossible : {reason}",
+        "charging": "en charge",
+        "charging state unknown": "état de charge inconnu",
+        "network type unknown": "type de réseau inconnu",
+        "on Wi-Fi or Ethernet": "en Wi-Fi ou Ethernet",
+        "on battery": "sur batterie",
+        "on mobile data": "en données mobiles",
+        "upload failed: {reason}": "échec de l’envoi : {reason}",
+        "{videos} videos, {missing} without thumbnail. Done: {done} of {todo}, failed: {failed}.": "{videos} vidéos, {missing} sans vignette. Terminé : {done} sur {todo}, échecs : {failed}."
+    },
+    "pluralForm": "nplurals=2; plural=(n > 1);"
+}
