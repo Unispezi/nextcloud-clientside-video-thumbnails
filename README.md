@@ -46,7 +46,7 @@ For testing, **Administration settings → Additional settings → Clientside Vi
 
 ## Translations
 
-German is included, informal (`de`) and formal (`de_DE`), in `l10n/`. Texts go through `$l->t()` in the templates and `t()`/`n()` in the scripts.
+German, informal (`de`) and formal (`de_DE`), and French (`fr`) are included, in `l10n/`. Texts go through `$l->t()` in the templates and `t()`/`n()` in the scripts.
 
 ## Development
 
